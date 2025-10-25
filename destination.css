@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+    
+body {
+    background-color: beige;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: beige;
+ }
+  
+header {
+    background-image: radial-gradient(green, darkgreen);
+    color: white;
+    padding: 1.5rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+nav a{
+    font-size: 20px;
+}
+    
+.logo {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 2rem;
+    color: white;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+}
+    
+nav a {
+    color: aliceblue;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+    
+nav a:hover {
+    color: #fffacd;
+}
+
+.title{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0 auto 80px;
+    position: relative;
+    line-height: 60px;
+    color: #555;
+}
+
+.intro{
+    height: 300px;
+    background: url('https://i.pinimg.com/736x/66/db/65/66db65ce2b67700d41383c999e1be708.jpg');
+    padding: 40px;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    margin: 0;
+    position: relative;
+    line-height: 60px;
+    color: white;
+}
+
+.intro h2{
+    color: white;
+}
+
+.intro h3{
+    font-size: 40px;
+    color: darkred;
+}
+
+.intro p{
+    font-size: 25px;
+}
+
+
+.destinations {
+    padding: 4rem 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.destination {
+    width: 30%;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.destination:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.destination img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-bottom: 3px solid #ff4500;
+}
+
+.destination h2 {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.8rem;
+    color: #ff4500;
+    padding: 1rem 1.5rem 0.5rem;
+}
+
+.destination p {
+    font-size: 1rem;
+    color: #555;
+    padding: 0 1.5rem 1.5rem;
+    line-height: 1.6;
+}
+
+.destination p strong {
+    color: #333;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
